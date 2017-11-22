@@ -15,7 +15,7 @@ Welcome to the GEO1005_GROUP-7 wiki!
 * Maximum workload per dispatcher
 
 ## Required information
-* Emergency level and location of the calamities?
+* GRIP level and location of the calamities?
 * Number of available firetrucks and their location?
 * Traffic status? bridges status?
 * Current workload of other dispatchers?
