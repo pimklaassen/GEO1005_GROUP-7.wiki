@@ -4,7 +4,7 @@ Designer tab
 
 Dispatcher tab
 
-![](https://www.dropbox.com/s/y00cd57gb2e9cpt/Dispatcher%20tab.png?dl=0)
+![](https://ibb.co/dObQZ6)
 
 The Dispatcher tab contains the interaction between dispatchers and Brigade units. The first step is to select a route for 
 the brigade unit. This can be done selecting a truck of the “Trucks in station” screen and clicking in one route.
