@@ -22,7 +22,7 @@
 
 [Updating intentions](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Updating-intentions)
 
-[Truk list](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Truck-unit-types)
+[Truck list](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Truck-unit-types)
 
 [Issues](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Issues)
 
