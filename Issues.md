@@ -1,1 +1,1 @@
-During the developing process, some issues have appeared:
+Any known issues will be posted here as soon as reported. 
