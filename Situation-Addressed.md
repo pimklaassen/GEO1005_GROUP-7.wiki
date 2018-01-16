@@ -6,6 +6,12 @@ While this has no major consequences for most road users, it can be dramatic for
 
 The bridge command services are (at least in theory) linked to the emergency services via the so-called P2000 emergency notifications. While it seems no problem to make rather small vessels on secondary waterlines wait, the situation is different for major bridges. These ones are higher and only need to open when rather big vessels want to pass. Bigger vessels mean more energy in movement and are therefore harder to maneuver and break (for instance in the case of a bridge which unexpectedly stays closed), especially if tugboats are used. 
 
+--- Example: the situation of the Erasmus Bridge in Rotterdam ---
+
+ GEO1005_GROUP-7/situation erasmus picture.GIF 
+
+ GEO1005_GROUP-7/situation erasmus map.GIF 
+
 --- Scenario -- 
 
 Barry is a dispatcher in Rotterdam at the firefighter station ‘Baarn’ next to the Erasmus-bridge. When he went to work to take his shift at 6am, he had to wait for 10 minutes at the Erasmus bridge as this one was open. Some windmill elements where being transported on the Maas.
