@@ -7,7 +7,7 @@ Base is based on the year 2016.
 
 ### Map layer
 
-Map layer based on Web Map Tile Services, provided by the government on geodata.nationaalgeoregister.nl (also known as PDOL) by  OGC® Standards. The source provides a Netherlands ground layer map with infrastructures and buildings. 
+Map layer based on Web Map Tile Services, provided by the government on geodata.nationaalgeoregister.nl (also known as PDOK) by  OGC® Standards. The source provides a Netherlands ground layer map with infrastructures and buildings. 
 
 ### Brigade Unit Types
 
