@@ -1,6 +1,6 @@
 [Home](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki)
 
-[Start](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
+[Specifications overview](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
 
 [Scenario](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
 
