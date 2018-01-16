@@ -11,7 +11,9 @@ Map layer based on Web Map Tile Services, provided by the government on geodata.
 
 ### Fire-Brigade Trucks
 
-The different types of trucks that are used by the Dutch fire brigades have been compiled by internet research.  
+The different types of trucks that are used by the Dutch fire brigades have been compiled from internet research (see scheme below). An example list of such trucks is loaded by default in the plugin. 
+
+![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Truck%20list.png)  
 
 ### Vessel data
 
