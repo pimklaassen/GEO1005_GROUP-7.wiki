@@ -1,4 +1,4 @@
-[](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/picture%20erasmus%20open.GIF)
+![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/picture%20erasmus%20open.GIF)
 Photo source: http://footo.nl/userphotos/2010/1004/6050oo76042098132.jpg
 
 ---Introduction---
