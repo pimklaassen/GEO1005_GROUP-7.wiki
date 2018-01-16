@@ -148,11 +148,11 @@ Cancels the simulation and clears the screen, sets all states back to original
 
 Cancels the simulation and clears the screen when the time is up.
 
-** class TimedEvent(QtCore.QThread) **
+**class TimedEvent(QtCore.QThread)**
 
 This thread regulates the timing of bridges. each time it passes the open bridges of that moment, parsed from the bridge opening data. It has constant time interval, which can be regulated by the speed parameter.
 
-** class TimedVesselEvent(QtCore.QThread) **
+**class TimedVesselEvent(QtCore.QThread)**
 
 This thread regulates the timing of arriving vessels. It doesn't have a constant time interval, the time is passed from the parsed vessel stream data to simulate a realistic scenario. Each time is passes a vessel object to be checked if it will open a bridge. 
 
