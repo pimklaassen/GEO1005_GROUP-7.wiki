@@ -1,8 +1,8 @@
 [Home](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki)
 
-[Specifications overview](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
+[Specifications overview](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Specifications-overview)
 
-[Situation addressed](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
+[Situation addressed](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Situation-Addressed)
 
 [Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
