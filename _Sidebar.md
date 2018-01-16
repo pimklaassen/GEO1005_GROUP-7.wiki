@@ -2,9 +2,9 @@
 
 [Start](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
 
-[Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
-
 [Scenario](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
+
+[Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
 
 [Data Model & UML Diagram](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/UML-diagram)
 
