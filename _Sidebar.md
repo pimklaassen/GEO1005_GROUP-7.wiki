@@ -4,6 +4,8 @@
 
 [Scenario](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
 
+[Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
+
 [Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
 
 [Data Model & UML Diagram](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/UML-diagram)
@@ -17,8 +19,6 @@
 [Function details](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Functions-details)
 
 [Interface development](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Interface-development)
-
-[Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
 [Updating intentions](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Updating-intentions)
 
