@@ -2,12 +2,17 @@
 
 ![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Designer%20tab.png)
 
+*Loading data
 When opening the plugin, the first tab that pops up is the data loading tab. Starting a simulation can be done in 5 easy steps:
 1) Among all buttons, the only clickable one should be the 'select project data'. In the zip file, go into the 'sample_data' folder and select the project file. 
 2) The second button should now be enabled - load the bridges data. The explorer should normally open in the same 'sample_data' folder where a file named 'bridges data' needs to be selected.
 3) Now the third button becomes active: the 'vessel data' file should be selected here. 
 4) When all files are loaded, the start simulation button at the bottom should be selected. If the user wishes so, he can set the speed of the simulation which is set to 5 by default. The interface automatically jumps to the dispatcher tab which is described below.
 5) You can check whether the simulation runs correctly by checking whether messages appear in the 'opening bridges' and 'approaching vessels'. 
+
+*Exporting the dispatching log to the location of your choice
+1) When the button 'stop simulation' is clicked or the simulation stops by itself because of the files having reached their end - a message pops up and asks the user to select a location to export a logfile of the dispatches
+2) Select the folder of your choice to store this log and click 'ok'. The name of the folder cannot be specified so leave the text box at the bottom empty. If you do not wish to export the data, click on 'cancel'.
 
 ## Dispatcher tab
 
@@ -39,35 +44,19 @@ Note: to activate/deactivate the auto-dispatching mode, click the button “Auto
 ---Extra functions---
 
 *Reassigning a route
-It is possible to reassign a route to a truck which is already en route, by selecting the truck in the “Truck in route screen”, checking the “Reassign” box and and clicking on the new route (works only in standard dispatching mode, the destination needs to be clicked on the canvas in that case too). To stop reassigning routes, simply uncheck the button by clicking on it again.
+It is possible to reassign a route to a truck which is already en route, by 
+1) selecting the truck in the “Truck in route screen”, 
+2) checking the “Reassign” box and and clicking on the new route (works only in standard dispatching mode, the destination needs to be clicked on the canvas in that case too). 
+Note: To stop reassigning routes, simply uncheck the button by clicking on it again.
 
-*
+*Sending a dispatched truck back to the station
+1) Select the truck in the 'trucks in route' list 
+2) and then click the button 'Send truck back to Station'. 
+
+*Sending a message to a truck
+1)Select a truck in the 'trucks in route' list.
+2)Type a message in the text bar at the right to the 'add' button
+3)Click on add - the message will then appear in the message window on the bottom.
 
 
-
---- 
-
-The Dispatcher tab contains the interaction between dispatchers and Brigade units. The first step is to select a route for 
-the brigade unit. This can be done selecting a truck of the “Trucks in station” screen and clicking in one route.
-
-It is possible to add or delete trucks which are able in the station using the “Add Truck” or “Delete Truck” buttons (the 
-name of the truck must be mentioned using the correct key message)
-
-Key message: id_truck name_car use_car type
-
-Example: 0001_CARP 320T_C_H
-
-It is possible to reassign a route, selecting a truck in the “Truck in route screen” and clicking in the new route (the 
-“Reassign” check box must be selected). 
-
-To send a message to a brigade unit, you should select one truck from the “Trucks in route” screen and write the message. 
-After that, click the “Add” button.
-
-To Cancel a route, select a truck from the “Trucks in route” screen and click the “Stop” button.
-
---- Auto dispatching mode ---
-To Activate/Disactivate the Auto-Dispatching mode, click the button “Auto On” or “Auto off”, correspondingly.
-
---- request help -- 
-To request help in the dispatching process, select one station (It must not be full) and click the “Help” Button.
  
