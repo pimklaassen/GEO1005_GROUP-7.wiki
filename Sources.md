@@ -9,9 +9,9 @@ Base is based on the year 2016.
 
 Map layer based on Web Map Tile Services, provided by the government on geodata.nationaalgeoregister.nl (also known as PDOK) by  OGC® Standards. The source provides a Netherlands ground layer map with infrastructures and buildings. 
 
-### Brigade Unit Types
+### Fire-Brigade Trucks
 
-The different Road-units that takes part in the possible Fire-combat scenarios, provided by the Brandweer department.  
+The different types of trucks that are used by the Dutch fire brigades have been compiled by internet research.  
 
 ### Vessel data
 
