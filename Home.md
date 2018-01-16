@@ -6,6 +6,7 @@ Photo source: http://footo.nl/userphotos/2010/1004/6050oo76042098132.jpg
 Within the course GEO1005 Spatial Decision Support for Planning and Crisis Management of the Master of Science Geomatics at Delft University of Technology, students are required to design and develop a Spatial Decision Support System. The project takes place within a period of 10 weeks (mid-November 2017 until end of January 2018) and is supervised by the Professors S. Zlatanova and J. Gil. Practitioner’s input is provided by two firemen and R&D responsible (Mr. Debeer and Fransen) within the Safety Region Rotterdam-Rijnmond.
 
 ![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Logo%20for%20wiki.GIF)
+
 DispatchHero logo (own work)
 
 ---About the plugin---
