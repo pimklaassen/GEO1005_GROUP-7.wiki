@@ -102,38 +102,58 @@ Used to change the extent of the canvas when a route is displayed
 
 Called when opening the programme to set up global variables
 
-###############To be completed! (Pim)################
-
 **DispatchHeroDockWidget(QtGui.QDockWidget, FORM_CLASS) class**
 
     def closeEvent(self, event):
 
+Closes the plugin after cleaning the canvas and resetting the data layers
+
     def setSpeed(self):
+
+Sets the speed when the simulation starts
 
     def importData(self, filename=''):
 
+Imports the project file and sets up the layers. Project path is stored in cache.
+
     def importBridgesData(self, filename=''):
+
+Imports the raw bridge opening data. It also parses the data and stores it in a variable. Path is stored in cache.
 
     def importVesselsData(self, filename=''):
 
+Imports the raw vessel stream data. It also parses the data and stores it in a variable. Path is stored in cache.
+
     def resetLayers(self):
+
+This is used to reset al layers to its original state
 
     def logVessels(self, vesselTime):
 
+This function sets a bridges status to pending if a ship is approaching. It uses some conditionals to check if a ship will open the bridge. It also detects if the state of pending bridges has changed, to prevent the network to recalculate each time a ship arrives.
+
     def showBridges(self, bridgeTime):
+
+This function updates the bridges and roads layer if a bridge opens. It also detects if the state of open bridges has changed.
 
     def startCounter(self):
 
+Starts the simulation by running two threads.
+
     def cancelCounter(self):
+
+Cancels the simulation and clears the screen, sets all states back to original
 
     def concludeCounter(self, result):
 
+Cancels the simulation and clears the screen when the time is up.
+
 ** class TimedEvent(QtCore.QThread) **
+
+This thread regulates the timing of bridges. each time it passes the open bridges of that moment, parsed from the bridge opening data. It has constant time interval, which can be regulated by the speed parameter.
 
 ** class TimedVesselEvent(QtCore.QThread) **
 
+This thread regulates the timing of arriving vessels. It doesn't have a constant time interval, the time is passed from the parsed vessel stream data to simulate a realistic scenario. Each time is passes a vessel object to be checked if it will open a bridge. 
 
-
-
-
-
+The two threads run separate but the speed parameter can regulate both of them.
