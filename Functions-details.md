@@ -1,13 +1,11 @@
 ### Statistics
 
-________lines of code with ________functions defined
-
-### Modules
-
-
+1233 lines of code with 43 functions defined (main file
+1 additional file for global variables (17 lines, 1 function)
 
 ### Functions
 
+**DispatchHeroDockWidget(QtGui.QDockWidget, FORM_CLASS) class**
 **Communications **
 
     def request_help(self):
@@ -49,4 +47,93 @@ Add a new brigade unit to the trucks in station screen
     def delete_truck_instance(self):
 
 Deletes a new brigade unit to the trucks in station screen
+
+**Visual**
+
+    def drawPolygon(self):
+
+Function used to draw a polygon on the map canvas - interacts with CanvasReleaseEvent of the MapTool
+
+    def zoomback(self):
+
+Used to zoom back to the initial view after displaying the routes (and rezooming) when a car has been dispatched
+
+    def buildNetwork(self):
+
+Same function as in the MapTool class - used for AutoDispatch mode
+
+    def calculateRoute(self):
+
+Same function as in the MapTool class - used for AutoDispatch mode
+
+**class MapTool(QgsMapTool)**
+
+    def activate(self):
+
+Sets the cursor when the MapTool class is activated and set as maptool
+
+    def clear(self):
+
+Cleans the canvas when closing the plugin
+
+    def screenToLayerCoords(self, screenPos, layer):
+
+Converts the coordinates from screen to layer when the map is clicked
+
+    def canvasReleaseEvent(self, mouseEvent):
+
+Activated when the canvas is clicked
+
+    def buildNetwork(self):
+
+Activated to build a (updated) graph network
+
+    def calculateRoute(self):
+
+Used to calculate the shortest path between the firestation and the destination
+
+    def rezoom(self, zoomextent):
+
+Used to change the extent of the canvas when a route is displayed
+
+**globvars file** 
+
+    def init():
+
+Called when opening the programme to set up global variables
+
+###############To be completed! (Pim)################
+
+**DispatchHeroDockWidget(QtGui.QDockWidget, FORM_CLASS) class**
+
+    def closeEvent(self, event):
+
+    def setSpeed(self):
+
+    def importData(self, filename=''):
+
+    def importBridgesData(self, filename=''):
+
+    def importVesselsData(self, filename=''):
+
+    def resetLayers(self):
+
+    def logVessels(self, vesselTime):
+
+    def showBridges(self, bridgeTime):
+
+    def startCounter(self):
+
+    def cancelCounter(self):
+
+    def concludeCounter(self, result):
+
+** class TimedEvent(QtCore.QThread) **
+
+** class TimedVesselEvent(QtCore.QThread) **
+
+
+
+
+
 
