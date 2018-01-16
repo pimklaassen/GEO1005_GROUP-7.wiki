@@ -1,0 +1,43 @@
+## Data loading tab
+
+![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Designer%20tab.png)
+
+When opening the plugin, the first tab that pops up is the data loading tab. Starting a simulation can be done in 5 easy steps:
+1) Among all buttons, the only clickable one should be the 'select project data'. In the zip file, go into the 'sample_data' folder and select the project file. 
+2) The second button should now be enabled - load the bridges data. The explorer should normally open in the same 'sample_data' folder where a file named 'bridges data' needs to be selected.
+3) Now the third button becomes active: the 'vessel data' file should be selected here. 
+4) When all files are loaded, the start simulation button at the bottom should be selected. If the user wishes so, he can set the speed of the simulation which is set to 5 by default. The interface automatically jumps to the dispatcher tab which is described below.
+5) You can check whether the simulation runs correctly by checking whether messages appear in the 'opening bridges' and 'approaching vessels'. 
+
+![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Designer%20tab.png)
+
+## Dispatcher tab
+
+![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/Dispatcher%20tab.png)
+The plug-in is built in a way to display instruction messages on the top of the screen - the user might read the part 'standard functions' or follow these messages and jump to the section 'extra functions' lower. 
+
+---standard functions---
+The Dispatcher tab contains the interaction between dispatchers and Brigade units. The first step is to select a route for 
+the brigade unit. This can be done selecting a truck of the “Trucks in station” screen and clicking in one route.
+
+It is possible to add or delete trucks which are able in the station using the “Add Truck” or “Delete Truck” buttons (the 
+name of the truck must be mentioned using the correct key message)
+
+Key message: id_truck name_car use_car type
+
+Example: 0001_CARP 320T_C_H
+
+It is possible to reassign a route, selecting a truck in the “Truck in route screen” and clicking in the new route (the 
+“Reassign” check box must be selected). 
+
+To send a message to a brigade unit, you should select one truck from the “Trucks in route” screen and write the message. 
+After that, click the “Add” button.
+
+To Cancel a route, select a truck from the “Trucks in route” screen and click the “Stop” button.
+
+--- Auto dispatching mode ---
+To Activate/Disactivate the Auto-Dispatching mode, click the button “Auto On” or “Auto off”, correspondingly.
+
+--- request help -- 
+To request help in the dispatching process, select one station (It must not be full) and click the “Help” Button.
+ 
