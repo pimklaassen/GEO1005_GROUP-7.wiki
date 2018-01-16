@@ -1,4 +1,4 @@
-Welcome to the GEO1005_GROUP-7 wiki!
+This page provides a short, keyword style overview of the four important aspects of the plugin: stakeholders, decisions to be supported, available and required information. 
 
 ## Stakeholders
 * Dispatchers
@@ -7,18 +7,19 @@ Welcome to the GEO1005_GROUP-7 wiki!
 ## Decicions to make
 * Route(s) of firetrucks to location(s); how to avoid losing time with open bridges?
 * How to distribute the firetrucks?
-* How to coordinate the decisions to make amongst different dispatchers?)
+* How to permit dispatchers requesting help from others?
 
 ## Available information
-* Position of bridges
 * Road network
-* Maximum workload per dispatcher
+* Position of bridges
+* Status of bridges
+* AIS data from ship traffic
 
 ## Required information
-* GRIP level and location of the calamities?
-* Number of available firetrucks and their location?
-* Traffic status? bridges status?
-* Current workload of other dispatchers?
-* Route choice of dispatcher?
-* Operation mode choice? (manual/automatic)
-* Assistance requests?
+* Location of the calamities
+* Number of available firetrucks in the station
+* Bridges status
+* Current workload of other dispatchers
+* Route choice of dispatcher
+* Operation mode choice (manual/automatic)
+* Assistance requests
