@@ -1,3 +1,9 @@
+---Introduction---
+
+Within the course GEO1005 Spatial Decision Support for Planning and Crisis Management of the Master of Science Geomatics at Delft University of Technology, students are required to design and develop a Spatial Decision Support System. The project takes place within a period of 10 weeks (mid-November 2017 until end of January 2018) and is supervised by the Professors S. Zlatanova and J. Gil. Practitioner’s input is provided by two firemen and R&D responsible (Mr. Debeer and Fransen) within the Safety Region Rotterdam-Rijnmond.
+
+---About the plugin---
+
 Dispatch Hero® is a widget developed for Spatial Decision customers who are in charge of dispatching fire rescue
 services to combat calamities that behove to fire brigade. With the functionalities that Dispatch Hero® provides to the 
 performer of the dispatching process, not only quickness, but also the efficiency of the process will be improved.
