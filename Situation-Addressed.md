@@ -10,6 +10,7 @@ The bridge command services are (at least in theory) linked to the emergency ser
 
 
 ![](https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/situation%20erasmus%20picture.GIF)
+photo source: http://mooiwerk.hethooghuis.nl/files/2010/12/Rotterdam_Erasmusbrug_Kop_van_Zuid_20050928_40201-3.jpg
 
 A good example we explored are the two opening bridges which link the two river banks of the Maas in the center of Rotterdam: first, the Erasmusbrug (bottom red arrow on the aerial picture) and second, the Koninginnebrug (top red arrow). Two other bridges exist in the area: the Willemsbrug (left black arrow) and the Koningshavenbrug (right black arrow). However, these ones are not mobile – the latter one is heritage from a disappeared train line and locked in upper position. Ships which are too big to fit under the Erasmusbrug and the Koninginnebrug therefore pass close to the south bank (right part of the maas on the picture, in brown on the map). 
 
