@@ -2,13 +2,15 @@
 
 [Start](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
 
-[Data Model](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Data-Model)
-
-[UML Diagram](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/UML-diagram)
+[Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
 
 [Scenario](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
 
+[Data Model & UML Diagram](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/UML-diagram)
+
 [Sources](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Sources)
+
+[Truck list](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Truck-unit-types)
 
 [Route Analytics](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Route-analytics)
 
@@ -18,12 +20,8 @@
 
 [Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
-[Quick Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
-
 [Updating intentions](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Updating-intentions)
 
-[Truck list](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Truck-unit-types)
-
-[Issues](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Issues)
+[Known issues](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Issues)
 
 [Authors](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Authors)
