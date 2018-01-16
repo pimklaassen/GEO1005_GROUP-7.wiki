@@ -1,6 +1,6 @@
 The actual version of the widget bases the calculation of the optimum route on two different variables:
 
-Road network
+---Road network---
 ***
 Just as in the sample project file, dispatchers can load a vector layer of type linestring in order to build a graph for the shortest path calculations. Additionally, a set of source points which contains all the intersections of the line network has to be created (using the built-in intersect tool of qgis) so that the network does not need to be re-built for each new destination: instead, the closest intersection is selected for each chosen destination. 
 
@@ -12,7 +12,7 @@ In manual dispatching, two alternative routes are computed additionally to the f
 
 Using these two points, the closest crossings (which has been marked as such in the source-points - either manually or automatically) is then identified for each of them. These two crossings are then used as via points and the alternative routes are calculated forcing them to pass through these ones. 
 
-Bridges
+---Bridges---
 ***
 To ease the process of the dispatchers, the route takes into consideration the status of the different bridges that might be open. This is done in several steps:
 1) The bridge status data (both predictions of openings basing on AIS data and actual openings of the bridges) is loaded by a thread. 
