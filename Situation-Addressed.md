@@ -8,7 +8,7 @@ The bridge command services are (at least in theory) linked to the emergency ser
 
 --- Example: the situation of the Erasmus Bridge in Rotterdam ---
 
- GEO1005_GROUP-7/situation erasmus picture.GIF 
+https://github.com/pimklaassen/GEO1005_GROUP-7/blob/master/situation%20erasmus%20map.GIF
 
  GEO1005_GROUP-7/situation erasmus map.GIF 
 
