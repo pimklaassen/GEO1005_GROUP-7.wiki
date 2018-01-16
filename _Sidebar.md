@@ -12,8 +12,6 @@
 
 [Sources](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Sources)
 
-[Truck list](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Truck-unit-types)
-
 [Route Analytics](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Route-analytics)
 
 [Function details](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Functions-details)
