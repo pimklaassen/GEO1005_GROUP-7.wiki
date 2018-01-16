@@ -1,8 +1,10 @@
-## Developers (TU Delft students)
+## Developers
 
 Pim Klaassen
 Pablo Ruben
 Guillermo Rodriguez-Mon Barrera
+
+MSc. students in Geomatics for the Built Environment at Delft University of Technology (NL)
 
 ## Supervisors (TU Delft professors)
 
