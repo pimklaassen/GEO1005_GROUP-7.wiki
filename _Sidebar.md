@@ -2,7 +2,7 @@
 
 [Specifications overview](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Start)
 
-[Scenario](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
+[Situation addressed](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Scenario)
 
 [Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
