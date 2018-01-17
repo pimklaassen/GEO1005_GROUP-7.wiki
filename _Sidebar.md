@@ -6,7 +6,7 @@
 
 [Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
-[Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Guide)
+[Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Start-Guide)
 
 [Data Model & UML Diagram](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/UML-diagram)
 
