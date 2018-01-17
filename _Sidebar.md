@@ -4,7 +4,7 @@
 
 [Situation addressed](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Situation-Addressed)
 
-[Brochure](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
+[Presentation](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Brochure)
 
 [Quick Start Guide](https://github.com/pimklaassen/GEO1005_GROUP-7/wiki/Quick-Start-Guide)
 
