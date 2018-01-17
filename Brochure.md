@@ -1,1 +1,0 @@
-The presentation which will be held on Friday 19th of January will be uploaded here.
