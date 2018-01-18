@@ -1,4 +1,5 @@
-##Installation
+## Installation
+
 To install the plugin, unzip the downloaded folder and deploy it using pb_tool.
 
 Important note: as the plugin needs to write files (both temporary and records) it only works when run in qgis as administrator! Also, it does not run on mac as even with administrator rights file access is denied (as there was no Mac available when developing this issue could not be discovered before releasing).
